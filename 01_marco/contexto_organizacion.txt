@@ -1,0 +1,14 @@
+ORGANIZACIÓN: Servicios Educativos Andinos del Sur S.A.C. (SEAS)
+TIPO: Caso académico simulado
+SECTOR: Educación y capacitación profesional privada
+ACTIVIDAD PRINCIPAL: Prestación de programas de capacitación, educación continua y servicios educativos presenciales y virtuales para estudiantes y profesionales.
+UBICACIÓN: Tacna, Perú
+ALCANCE DEL PETI: Procesos académicos, administrativos, atención al estudiante, analítica, infraestructura, ciberseguridad y canales digitales.
+HORIZONTE DEL PETI: 2027-2029
+
+SUPUESTOS INTERNOS SIMULADOS:
+- 65% de contratos/licencias de TI están denominados en US$.
+- 68% de procesos críticos dependen directamente de TI.
+- 42% de servicios al estudiante son digitales.
+- Meta: 75% de servicios al estudiante digitalizados en 24 meses.
+- Objetivo de disponibilidad: 99.5%.

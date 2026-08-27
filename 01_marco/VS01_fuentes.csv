@@ -1,0 +1,10 @@
+﻿id,Fuerza del contexto,Fuente oficial,Institución,Serie o indicador,URL,Periodicidad,Última actualización
+F-01,Conectividad digital,Hogares que acceden al servicio de Internet,INEI - ENAHO,"% de hogares con acceso a Internet, Tacna",https://www.inei.gob.pe/media/MenuRecursivo/indices_tematicos/c17_1_1.xlsx,Anual / publicación estadística,2024
+F-02,Volatilidad cambiaria,Series estadísticas BCRP,BCRP,"Tipo de cambio interbancario, promedio mensual",https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01207PM,Mensual,Jul.2026
+F-03,Inflación,Series estadísticas BCRP,BCRP,"IPC Lima Metropolitana, variación % 12 meses",https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01273PM,Mensual,Jul.2026
+F-04,Penetración móvil,Líneas móviles / indicadores de telecomunicaciones,OSIPTEL / Datos Abiertos,Líneas móviles en servicio / penetración móvil,https://www.datosabiertos.gob.pe/dataset/l%C3%ADneas-m%C3%B3viles,Trimestral,Consultar portal
+F-05,Actividad económica,Series estadísticas BCRP,BCRP,Producto bruto interno - índice y variación interanual,https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01770AM,Mensual,Jun.2026
+F-06,Gasto público y capacidad de inversión,Consulta Amigable,MEF,Ejecución presupuestal,https://apps5.mineco.gob.pe/transparencia/,Diaria,Consulta en línea
+F-07,Uso de Internet en el mercado,World Development Indicators,Banco Mundial,Personas que usan Internet (% de la población),https://api.worldbank.org/v2/,Anual,2024
+F-08,Adopción móvil regional,World Development Indicators,Banco Mundial,Suscripciones móviles por cada 100 personas,https://api.worldbank.org/v2/,Anual,2024
+F-09,Capacidad de innovación,World Development Indicators,Banco Mundial,Gasto en I+D (% del PBI),https://api.worldbank.org/v2/,Anual,2024

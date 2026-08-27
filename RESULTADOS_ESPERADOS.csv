@@ -1,0 +1,13 @@
+﻿#,Resultado esperado,¿Se logró?,Evidencia
+1,Matriz de fuentes con al menos 7 fuerzas y fuente oficial,Sí,01_marco/VS01_fuentes.csv
+2,"Series BCRP con URL, fecha y hash",Sí,evidencias/VS_series_bcrp.csv
+3,Indicadores Banco Mundial con comparación regional,Sí,evidencias/VS_series_banco_mundial.csv
+4,Al menos una serie de INEI/OSIPTEL/Datos Abiertos,Sí,evidencias/VS_serie_inei_tacna.csv
+5,Gráfico de contexto con serie nacional y comparación regional,Sí,graficos/VS_contexto.png
+6,Matriz de vigilancia con decisión que obliga,Sí,01_marco/VS05_matriz_vigilancia.csv
+7,Cero filas sin decisión asociada,Sí,Validación automática del notebook
+8,Al menos 3 oportunidades y 3 amenazas con cifra y fuente,Sí,Matriz + sección 1.1
+9,Postura de TI identificada y justificada,Sí,Sección 1.1.4
+10,Procedimiento de actualización con responsable y umbral,Sí,Sección 1.1.5
+11,Sección 1.1 redactada con fuentes,Sí,01_marco/1.1_contexto_tendencias.md
+12,Etiqueta v0.2 y hashes registrados,Sí,.git tag v0.2 + evidencias/HASHES.txt
